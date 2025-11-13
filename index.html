@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8" />
+<title>AirCircle 动态圆环</title>
+<style>
+  body {
+    margin: 0;
+    background: #00a8a8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+</style>
+</head>
+<body>
+  <div id="air"></div>
+  <script type="module">
+    import AirCircle from './AirCircle.js';
+
+    new AirCircle(document.getElementById('air'), {
+      size: 640,          // 画布大小
+      ringRadius:200,     // 圆环基础半径
+      ringLineWidth: 1.5, // 圆环线条粗细
+      ringOpacity: 0.4,   // 圆环透明度
+      ringLayers: 25,     // 圆环层数
+      ringRotateSpeed: 0.05, // 圆环旋转速度
+      ringWave:10,        // 波动幅度
+      particleCount: 20, // 粒子数量
+      particleSpeed: 0.6, // 粒子吸入速度
+      particleSize: 5     // 粒子大小
+    });
+  </script>
+</body>
+</html>
