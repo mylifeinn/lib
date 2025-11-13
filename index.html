@@ -19,17 +19,19 @@
   <script type="module">
     import AirCircle from './AirCircle.js';
 
+    // 参数全部可配置，按需修改
     new AirCircle(document.getElementById('air'), {
-      size: 640,          // 画布大小
-      ringRadius:200,     // 圆环基础半径
-      ringLineWidth: 1.5, // 圆环线条粗细
-      ringOpacity: 0.4,   // 圆环透明度
-      ringLayers: 25,     // 圆环层数
-      ringRotateSpeed: 0.05, // 圆环旋转速度
-      ringWave:10,        // 波动幅度
-      particleCount: 20, // 粒子数量
-      particleSpeed: 0.6, // 粒子吸入速度
-      particleSize: 5     // 粒子大小
+      size: 500,          // 画布大小
+      particleCount: 15, // 粒子数量
+      particleSpeed: 0.5, // 粒子吸入速度
+      particleSize: 5,     // 粒子大小
+      ringLayers: 10,     // 圆环层数
+      ringWave: 2,        // 波动幅度
+      ringBaseRadius: 200, // 圆环基础半径
+      ringLayerSpacing: 3, // 圆环层间距
+      ringLineWidth: 2,   // 圆环线条粗细
+      ringOpacity: 0.5,   // 圆环透明度
+      ringRotateSpeed: 0.01 // 圆环旋转速度
     });
   </script>
 </body>
